@@ -98,6 +98,7 @@
 
   /* TRAVEL */
   .travel-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-bottom: 2.5rem; }
+  .travel-card { min-width: 0; }
   .travel-card h3 { font-size: 1rem; font-weight: 700; color: var(--nsf-blue-dark); margin-bottom: 0.6rem; }
   .travel-card p { font-size: 0.9rem; color: var(--text-mid); }
   .venue-box { display: flex; gap: 1.5rem; align-items: flex-start; background: var(--off-white); border: 1px solid var(--border); border-radius: 6px; padding: 1.5rem; flex-wrap: wrap; }
@@ -106,6 +107,17 @@
   .transit-list { list-style: disc; margin: 0.9rem 0 0 1.1rem; font-size: 0.88rem; color: var(--text-mid); }
   .transit-list li { margin-bottom: 0.55rem; }
   .transit-list strong { color: var(--nsf-blue-dark); }
+
+  .lodging-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; margin-top: 1rem; }
+  .lodging-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 0.85rem; }
+  .lodging-table thead th { font-family: 'Open Sans Condensed', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--nsf-blue-dark); background: var(--off-white); text-align: left; padding: 0.8rem 1rem; border-bottom: 2px solid var(--nsf-blue-20); white-space: nowrap; }
+  .lodging-table tbody td { padding: 0.9rem 1rem; color: var(--text-mid); border-bottom: 1px solid var(--border); vertical-align: top; }
+  .lodging-table tbody tr:last-child td { border-bottom: none; }
+  .lodging-table tbody tr:hover td { background: var(--off-white); }
+  .lodging-table td.lodging-name { font-weight: 700; color: var(--nsf-blue-dark); white-space: nowrap; }
+  .lodging-table a.lodging-link { color: var(--nsf-blue); font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .lodging-table a.lodging-link:hover { color: var(--nsf-blue-dark); text-decoration: underline; }
+  .lodging-note { font-size: 0.8rem; color: var(--text-light); margin-top: 0.75rem; font-style: italic; }
 
   /* REGISTER */
   .register-layout { display: grid; grid-template-columns: 1fr 300px; gap: 2.5rem; align-items: start; }
@@ -251,7 +263,60 @@
         </div>
         <div class="travel-card">
           <h3>Lodging</h3>
-          <p>Please check back for a list of hotel options.</p>
+          <div class="lodging-table-wrap">
+            <table class="lodging-table">
+              <thead>
+                <tr>
+                  <th>Hotel</th>
+                  <th>Breakfast Included</th>
+                  <th>Parking</th>
+                  <th>Room Rate/Night<br><span style="display:block; font-weight:400; letter-spacing:normal; text-transform:none; font-family:'Open Sans',sans-serif; font-size:0.72rem; color:var(--text-light); margin-top:0.15rem;">Subject to change</span></th>
+                  <th>Check-In Time</th>
+                  <th>Check-Out Time</th>
+                  <th>Link</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="lodging-name">Hilton Orrington</td>
+                  <td>Yes</td>
+                  <td>Valet: $37/night</td>
+                  <td>$135.00</td>
+                  <td>3:00 PM</td>
+                  <td>12:00 PM</td>
+                  <td><a class="lodging-link" href="https://www.hilton.com/en/hotels/ordoehf-hilton-orrington-evanston/" target="_blank" rel="noopener">Book →</a></td>
+                </tr>
+                <tr>
+                  <td class="lodging-name">Hyatt House</td>
+                  <td>Yes</td>
+                  <td>Self-Parking: $25/night<br>Valet: $37/night</td>
+                  <td>$200.00</td>
+                  <td>3:00 PM</td>
+                  <td>11:00 AM</td>
+                  <td><a class="lodging-link" href="https://www.hyatt.com/hyatt-house/en-US/chixe-hyatt-house-chicago-evanston" target="_blank" rel="noopener">Book →</a></td>
+                </tr>
+                <tr>
+                  <td class="lodging-name">Hilton Garden Inn</td>
+                  <td>No</td>
+                  <td>Self-Park: $24/night</td>
+                  <td>$120.00</td>
+                  <td>3:00 PM</td>
+                  <td>11:00 AM</td>
+                  <td><a class="lodging-link" href="https://www.hilton.com/en/hotels/ordevgi-hilton-garden-inn-chicago-north-shore-evanston/" target="_blank" rel="noopener">Book →</a></td>
+                </tr>
+                <tr>
+                  <td class="lodging-name">Graduate by Hilton Evanston</td>
+                  <td>No</td>
+                  <td>Valet: $35.00</td>
+                  <td>$145.00</td>
+                  <td>4:00 PM</td>
+                  <td>11:00 AM</td>
+                  <td><a class="lodging-link" href="https://www.hilton.com/en/hotels/ordgegu-graduate-evanston/" target="_blank" rel="noopener">Book →</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="lodging-note">Please confirm current pricing and availability directly with each hotel.</p>
         </div>
       </div>
     </div>
